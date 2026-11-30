@@ -12,10 +12,10 @@ dependencies = [
     "logger>=1.4",
     "tabulate>=0.10.0",
     "requests>=2.34.2",
-    "pyyaml>=6.0.3",
+    "pyyaml>=6.0.4",
     "keyring>=25.7.0",
-    "packaging>=26.3",
-    "argcomplete>=3.7.2",
+    "packaging>=26.4",
+    "argcomplete>=3.8.0",
 ]
 keywords = ["api", "framework", "cli", "command-lint", "python", "cli-tool"]
 classifiers = [
