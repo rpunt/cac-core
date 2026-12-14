@@ -15,7 +15,7 @@ dependencies = [
     "pyyaml>=6.0.4",
     "keyring>=25.7.0",
     "packaging>=26.4",
-    "argcomplete>=3.8.0",
+    "argcomplete>=3.9.1",
 ]
 keywords = ["api", "framework", "cli", "command-lint", "python", "cli-tool"]
 classifiers = [
@@ -36,7 +36,7 @@ test = [
     "pytest>=9.2.0",
 ]
 lint = [
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "black>=26.10.1",
     "isort>=9.0.2",
     "pylint>=4.1.5",
